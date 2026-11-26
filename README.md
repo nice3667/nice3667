@@ -17,7 +17,7 @@ Alongside web development, I work in the trading-technology space: writing Exper
 
 ## 🚀 Featured Projects
 
-### 📈 [project_ai](https://github.com/nice3667/project_ai): MT5 Algorithmic Trading Bot
+### 📈 [mt5-algo-trading-bot](https://github.com/nice3667/mt5-algo-trading-bot): MT5 Algorithmic Trading Bot
 An automated trading system for **XAUUSD (gold)** and **BTCUSD** on MetaTrader 5.
 - Implements the **FlowkingSniper** strategy (OBV + Momentum + Supertrend) and a Smart Money Concepts (SMC) M5 strategy with an AI bridge
 - Includes a pending-order engine, risk management (ATR-based stop loss / take profit, position sizing), and trading-hours control
@@ -25,7 +25,7 @@ An automated trading system for **XAUUSD (gold)** and **BTCUSD** on MetaTrader 5
 
 `Python` `MetaTrader5` `pandas` `NumPy`
 
-### 🖥️ [web-admin](https://github.com/nice3667/web-admin): Client Management Admin Panel
+### 🖥️ [trading-client-admin-panel](https://github.com/nice3667/trading-client-admin-panel): Client Management Admin Panel
 A full stack admin dashboard for managing trading clients and their account data.
 - Syncs client account data from external broker APIs and presents it in reports and dashboards
 - Role- and permission-based access control for admins
@@ -33,7 +33,7 @@ A full stack admin dashboard for managing trading clients and their account data
 
 `Laravel` `Vue.js` `MySQL` `REST API`
 
-### 🎓 [GOGOLD](https://github.com/nice3667/GOGOLD): Learning & Package Sales Platform
+### 🎓 [gogold-learning-platform](https://github.com/nice3667/gogold-learning-platform): Learning & Package Sales Platform
 A web platform for selling study courses, packages, and documents.
 - Package and course catalogue, document purchases, and payment handling with bank-account management
 - User and admin areas, plus two-factor authentication (2FA)
@@ -41,7 +41,7 @@ A web platform for selling study courses, packages, and documents.
 
 `Laravel` `Vue.js` `Tailwind CSS` `Vite`
 
-### 📡 [indoor_map](https://github.com/nice3667/indoor_map): BLE Indoor Positioning
+### 📡 [ble-indoor-positioning](https://github.com/nice3667/ble-indoor-positioning): BLE Indoor Positioning
 A system that estimates a device's position inside a building using ESP32 Bluetooth beacons.
 - Scans beacons with Bluetooth Low Energy and converts signal strength (RSSI) to distance
 - Calculates position with **trilateration** (needs 3+ beacons) using NumPy
@@ -49,7 +49,7 @@ A system that estimates a device's position inside a building using ESP32 Blueto
 
 `Python` `Flask` `Bleak` `ESP32` `NumPy`
 
-### 🤖 [MQL5](https://github.com/nice3667/MQL5): MetaTrader 5 Expert Advisors
+### 🤖 [mt5-expert-advisors](https://github.com/nice3667/mt5-expert-advisors): MetaTrader 5 Expert Advisors
 A collection of MT5 Expert Advisors (EAs) built and tested for automated trading.
 
 `MQL5` `MT5`
